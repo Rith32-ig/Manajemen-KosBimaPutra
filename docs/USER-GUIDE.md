@@ -110,42 +110,155 @@ dan kembali ke layar login.]
 ### 4.5 Akun Saya
 
 ### 4.6 Beranda Penghuni
+**Tujuan**: layar utama penghuni — melihat lama menghuni, status pembayaran bulan ini, dan jalan pintas ke semua fitur penghuni.
 
-### 4.7 Kirim Bukti Pembayaran
+**Prasyarat**: login sebagai Penghuni dengan akun yang sudah dihubungkan pengelola dan berstatus aktif.
 
-### 4.8 Lapor Keluhan
+1. Masuk dengan akun penghuni. Beranda tampil dengan sapaan "Halo" dan nama Anda.
+2. Baca kartu biru di bagian atas: Lama menghuni (jumlah hari), nomor kamar, tanggal masuk, dan status Pembayaran bulan berjalan (contoh: "Belum bayar" atau "Lunas").
+3. Ketuk Gabung Grup WhatsApp Koordinasi (tombol hijau) untuk membuka grup koordinasi kos.
+4. Ketuk Laporkan Masalah / Keluhan Kos (tombol oranye) untuk membuat keluhan baru (lihat 4.10).
+5. Gunakan empat jalan pintas: Izin Malam (4.6), Pengumuman (4.7), Aturan (4.8), dan Bukti Bayar (4.9).
+6. Gulir ke bawah untuk melihat Keluhan Saya dan Riwayat Tagihan (daftar tagihan per bulan beserta statusnya, misalnya "Lunas").
+7. Pindah antarlayar lewat bilah bawah: Beranda, Lapor, Info, dan Keluar. 
+8. Ketuk Keluar untuk mengakhiri sesi dan kembali ke layar login.
+9. Ketuk ikon profil di kanan atas untuk membuka Akun Saya (4.11).
 
-### 4.9 Pengumuman
+**Bila gagal**: bila yang tampil adalah layar Akun dan bukan Beranda, akun Anda belum dihubungkan pengelola (lihat Troubleshooting).
 
-### 4.10 Akun Saya (Penghuni)
-
-### 
+### 4.6 Izin Pulang Malam
  
-[isi — ikuti pola di atas. Layar acuan: src/screens/admin/DashboardScreen.tsx.
-Yang ada di layar: sapaan "Selamat datang, [nama]", kartu Total Pesanan,
-Pendapatan Hari Ini, Dine-in / Take Away / Delivery, dan seksi Menu Terlaris.
-Bila tidak ada data hari ini, tampil "Belum ada data hari ini". Tarik layar
-ke bawah untuk memuat ulang. Ikon keluar di kanan atas mengeluarkan akun
-dan kembali ke layar login.]
+**Tujuan:** memberi tahu pengelola bahwa Anda akan pulang setelah gerbang dikunci (pukul 22.00), agar pengelola tidak menunggu.
+
+**Prasyarat:** login sebagai Penghuni.
  
+1. Di Beranda, ketuk **Izin Malam**. Jendela **Izin Pulang Malam** terbuka.
+2. Isi **Perkiraan jam tiba** (contoh: 23:00).
+3. Pilih **Alasan** dari daftar pilihan (contoh: "Kuliah / tugas kelompok").
+4. Isi **Catatan** bila perlu — kolom ini opsional (contoh: pulang dijemput teman).
+5. Ketuk **Kirim Izin**.
+6. Untuk membatalkan, ketuk tombol **X** di kanan atas jendela.
+ 
+**Bila gagal:** periksa koneksi internet lalu kirim ulang. Ingatlah bahwa aturan kos mewajibkan konfirmasi ke pengelola untuk pulang malam (lihat 4.8).
+ 
+### 4.7 Pengumuman
+ 
+**Tujuan:** membaca informasi dari pengelola kos.
+**Prasyarat:** login sebagai Penghuni.
+ 
+1. Ketuk tab **Info** di bilah bawah, atau ketuk **Pengumuman** di Beranda.
+2. Layar **Pengumuman — Dari pengelola kos** tampil. Pengumuman dari pengelola muncul di layar ini.
+3. Ketuk **Beranda** di bilah bawah untuk kembali.
+ 
+**Catatan:** bila pengelola belum membuat pengumuman, layar ini tampil kosong seperti pada gambar.
+ 
+### 4.8 Aturan & Kontak Darurat
+ 
+**Tujuan:** membaca aturan kos dan menghubungi pengelola.
+**Prasyarat:** login sebagai Penghuni.
+ 
+1. Di Beranda, ketuk **Aturan**. Jendela **Aturan & Kontak Darurat** terbuka.
+2. Baca daftar aturan. Pada contoh: gerbang dikunci pukul 22.00, pulang malam wajib konfirmasi ke pengelola, kerusakan fasilitas dilaporkan lewat aplikasi atau WhatsApp, dan jaga kebersihan serta ketenangan bersama.
+3. Di bagian bawah terdapat nama pengelola kos. Ketuk tombol hijau **Hubungi** untuk menghubungi pengelola lewat WhatsApp.
+4. Ketuk tombol **X** untuk menutup jendela.
+ 
+**Bila gagal:** bila tombol Hubungi tidak membuka WhatsApp, pastikan aplikasi WhatsApp terpasang di HP.
+ 
+### 4.9 Unggah Bukti Bayar
+ 
+**Tujuan:** mengirim bukti transfer pembayaran sewa.
+
+**Prasyarat:** login sebagai Penghuni dan sudah memiliki foto bukti transfer di HP.
+ 
+1. Di Beranda, ketuk **Bukti Bayar**. Jendela **Unggah Bukti Bayar** terbuka.
+2. Pilih **Periode** pembayaran dari daftar (contoh: November 2026).
+3. Isi **Nominal (Rp)** dengan angka saja, tanpa titik atau koma (contoh: 1200000).
+4. Ketuk kotak **Ketuk untuk pilih foto**, lalu pilih foto bukti transfer dari galeri.
+5. Ketuk **Kirim Bukti**.
+6. Untuk membatalkan, ketuk tombol **X** di kanan atas jendela.
+ 
+
+**Bila gagal:** pastikan periode, nominal, dan foto sudah terisi sebelum mengirim, dan koneksi internet aktif.
+ 
+### 4.10 Lapor Keluhan
+ 
+**Tujuan:** melaporkan kerusakan atau masalah di kos kepada pengelola.
+
+**Prasyarat:** login sebagai Penghuni.
+ 
+1. Ketuk tab **Lapor** di bilah bawah, atau ketuk **Laporkan Masalah / Keluhan Kos** di Beranda. Layar **Keluhan Baru** terbuka.
+2. Pilih kategori: **Wi-Fi**, **Fasilitas**, **Air**, atau **Listrik**. Kategori terpilih berwarna biru.
+3. Isi **Ceritakan masalahnya** dengan penjelasan singkat (contoh: air di kamar mandi mati sejak pagi).
+4. Ketuk kotak **Ketuk untuk memilih foto** untuk melampirkan **Foto bukti**. Format JPG/PNG, maksimal 5 MB.
+5. Ketuk **Kirim Laporan**.
+6. Keluhan yang sudah dikirim dapat dilihat di bagian **Keluhan Saya** pada Beranda. Ketuk tombol panah kembali untuk keluar dari layar ini.
+ 
+**Bila gagal:** bila foto tidak bisa dipilih, pastikan formatnya JPG/PNG dan ukurannya tidak melebihi 5 MB.
+ 
+### 4.11 Akun Saya
+ 
+**Tujuan:** melihat data akun dan mengelola cara masuk. Layar ini juga menjadi layar awal bagi akun yang belum dihubungkan pengelola.
+**Prasyarat:** login (Penghuni maupun Pengelola).
+ 
+1. Ketuk ikon profil di kanan atas Beranda. Layar **Akun Saya** terbuka.
+2. Bagian atas menampilkan nama, **Peran**, **Email**, **Nomor HP**, dan **Metode masuk** (contoh: Nomor HP).
+3. Untuk mengganti password: ketuk **Ubah Password**, isi password baru (minimal 8 karakter), lalu simpan.
+4. Untuk mengganti email: ketuk **Ubah Email**, isi email baru, lalu simpan.
+5. Untuk mengganti nomor HP: ketuk **Ubah Nomor HP**, isi nomor baru, lalu simpan.
+6. Untuk menambah Google sebagai cara masuk: ketuk **Hubungkan akun Google** dan pilih akun Google. Google ditambahkan ke akun yang sama, tidak membuat akun baru.
+7. Ketuk **Keluar** (tombol merah) untuk mengakhiri sesi, atau tombol panah kembali untuk kembali ke Beranda.
+ 
+**Catatan:** pada contoh, kolom Email kosong karena akun ini masuk dengan nomor HP. Mengisinya lewat **Ubah Email** menambah email sebagai data akun.
+ 
+**Bila gagal:** bila Hubungkan akun Google gagal, periksa koneksi internet lalu coba lagi.
  
 ## 5. Troubleshooting
+
+Pola: gejala → penyebab → perbaikan. Perbaikan yang belum dicoba ditandai "belum teruji".
  
-[isi — salin dari Langkah 4 modul praktikum Pertemuan 13. Pola tiap item:
-gejala → penyebab → perbaikan. Jangan menulis perbaikan yang belum dicoba.]
+| Gejala | Penyebab yang paling mungkin | Perbaikan |
+|---|---|---|
+| Setelah mendaftar sendiri, hanya layar Akun Saya yang terbuka | Akun belum dihubungkan ke data penghuni (disengaja agar tidak tertaut ke penghuni yang salah) | Minta pengelola memakai **Hubungkan Akun**, lalu masuk ulang (teruji — bukti laporan Pertemuan 10) |
+| Pesan "Akun sudah tidak aktif" saat masuk | Penghuni berstatus Keluar dan akunnya diblokir | Hubungi pengelola; bila kembali tinggal, pengelola dapat mengaktifkan kembali akun lama (teruji) |
+| Pendaftaran email ditolak | Email sudah dipakai akun Google | Masuk dengan **Masuk dengan Google** (teruji) |
+| Kotak "Email belum dikonfirmasi" | Tautan konfirmasi belum diklik | Buka email konfirmasi dari Supabase, periksa folder spam (belum teruji di APK) |
+| Login OTP SMS tidak bisa dipakai | Kirim SMS memerlukan biaya per SMS (kendala nyata, laporan Pertemuan 10) | Masuk dengan email, nomor HP + password, atau Google; atau minta pengelola mengatur ulang password |
+| Tambah penghuni ditolak | Nomor kamar tidak ada atau sudah terisi | Periksa nomor kamar (belum teruji di APK) |
+| Layar Prediksi menampilkan "Data belum mencukupi" | Kurang dari 3 bulan lengkap dengan pembayaran Lunas | Catat pembayaran tiap bulan sampai cukup (teruji — 15 unit test, laporan Pertemuan 11) |
+| MAE/RMSE dan rentang tidak muncul | Riwayat belum mencapai 5 bulan lengkap | Normal; tunggu data bertambah (teruji) |
+| Penghuni melihat "akses ditolak" di Prediksi | Fitur hanya untuk Pengelola | Masuk sebagai Pengelola (teruji — bukti laporan Pertemuan 11) |
+| Prediksi memakai jalur cadangan | Migrasi fungsi `riwayat_pendapatan_bulanan()` belum dijalankan di Supabase | Jalankan migrasi sesuai urutan nama file; untuk tim pengembang (belum teruji) |
+| Login Google tidak kembali ke aplikasi saat dijalankan lewat Expo Go | Alamat callback `exp://…` berubah bila IP laptop berubah | Daftarkan alamat baru di Redirect URLs Supabase; tidak berlaku untuk APK rilis; untuk tim pengembang (kendala nyata) |
+| Foto keluhan atau bukti bayar tidak bisa dilampirkan | Format atau ukuran tidak sesuai | Pakai JPG/PNG maksimal 5 MB (belum teruji) |
+ 
+[isi — tambahkan masalah lain yang benar-benar terjadi saat menguji APK]
  
 ## 6. FAQ
  
-[isi — pertanyaan yang sering ditanyakan pengguna. Contoh: apakah aplikasi
-butuh internet? (fitur prediksi on-device tetap jalan tanpa internet;
-data pesanan dan laporan butuh koneksi ke server). Tulis jawaban dari
-perilaku aplikasi yang benar-benar diuji.]
+**Apakah aplikasi butuh internet?**
+Ya. Masuk, data penghuni, pembayaran, dan prediksi dibaca dari server (Supabase). [isi — konfirmasi dari pengujian offline di APK]
+ 
+**Siapa saja yang bisa memakai aplikasi ini?**
+Dua peran: Pengelola (mengelola penghuni, pembayaran, rekap, dan prediksi) dan Penghuni (beranda, izin malam, pengumuman, aturan, bukti bayar, keluhan, akun). Peran ditentukan oleh data akun, lalu pengguna diarahkan sesuai perannya.
+ 
+**Di mana data saya disimpan?**
+Di Supabase (database dan autentikasi). Aplikasi menyimpan sesi masuk di perangkat agar Anda tetap masuk setelah aplikasi dibuka kembali.
+ 
+**Bagaimana cara memperbarui aplikasi?**
+Instal APK versi baru (versi = versionName di app.json). [isi — konfirmasi bahwa belum ada pembaruan otomatis (OTA); jangan ditulis sebagai fitur]
+ 
+**Apakah data penghuni yang keluar hilang?**
+Tidak. Statusnya menjadi Keluar dan akunnya diblokir; data pembayaran dan keluhan tetap tersimpan.
+ 
+**Seberapa akurat prediksi pendapatan?**
+Bergantung pada jumlah bulan data. Di bawah 6 bulan hasilnya hanya indikatif; mulai 6 bulan model dipilih otomatis. Hasil tetap perkiraan, bukan jaminan.
  
 ## 7. Changelog
  
 | Versi | Tanggal | Perubahan |
 | ----- | ------- | --------- |
-| [isi] | [isi]   | [isi — mis. tambah tab Prediksi, perbaiki label MA7] |
+| 1.0.0 | 05 Desember 2026 | Panduan pertama. Mencakup: satu form masuk untuk semua peran; rekap pembayaran sudah/belum bayar dengan filter bulan dan tahun; akun penghuni dikelola pengelola (tambah, atur password, hubungkan akun, penghuni keluar); masuk dengan Google, pendaftaran, lupa password, Akun Saya; tab Prediksi dan penghapusan peran pemilik; fitur penghuni (izin pulang malam, pengumuman, aturan, bukti bayar, lapor keluhan). |
  
 > Aturan: setiap build baru (naik versi) wajib memeriksa ulang panduan ini
 > — langkah, screenshot, dan changelog diperbarui bersamaan dengan rilis.
+ 
