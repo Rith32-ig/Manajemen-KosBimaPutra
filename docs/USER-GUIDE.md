@@ -3,7 +3,7 @@
 Versi: 1.0.0
 Tanggal: 05 Desember 2026
 Kelompok: Kelas B - Kelompok 4
-Anggota: Farid Ilham Alghifari (24880100  ), Dawwas zakka sutiono (24880100  ), Hanifah Eka Fauziah (24880100  ), Muhammad Dhiyaul Haque (2488010041)
+Anggota: Farid Ilham Alghifari (2488010066), Dawwas zakka sutiono (2488010015), Hanifah Eka Fauziah (2488010060), Muhammad Dhiyaul Haque (2488010041)
 Mata Kuliah: Pemrograman Mobile I
 Dosen: Mohamad Firdaus, M.Kom
 Universitas Islam Negeri Siber Syekh Nurjati Cirebon
@@ -162,9 +162,11 @@ Layar **Masuk** menyediakan dua tab: **Email** (tampil lebih dulu) dan **Nomor H
 - **Belum punya akun:** ketuk **Belum punya akun? Daftar dengan email** di bagian bawah layar.
 - **Kembali ke awal:** ketuk **← Kembali ke beranda**.
 
-## 4. Panduan per Fitur (Pengelola)
+## 4. Panduan per Fitur
 
-Setelah masuk, Pengelola melihat **lima menu** di bagian bawah layar: **Dashboard**, **Penghuni**, **Pembayaran**, **AI Forecasting**, dan **Keluhan**. Setiap panduan di bawah memakai langkah bernomor (satu aksi per langkah) dan menyebutkan apa yang dilakukan bila gagal.
+## Panduan Pengelola
+
+Setelah masuk, Pengelola melihat **enam menu** di bagian bawah layar: **Dashboard**, **Penghuni**, **Pembayaran**, **AI Forecasting**, **Keluhan**, dan **Pengumuman**. Setiap panduan di bawah memakai langkah bernomor (satu aksi per langkah) dan menyebutkan apa yang dilakukan bila gagal.
 
 ---
 
@@ -191,7 +193,7 @@ Dashboard memberi ringkasan kondisi kos bulan berjalan. Di bagian atas tertulis 
 4. Ketuk **Lihat papan keluhan →** untuk langsung membuka menu Keluhan.
 5. Ketuk **Lihat prediksi AI →** untuk membuka menu AI Forecasting.
 6. Ketuk **Akun** di pojok kanan atas untuk membuka halaman profil.
-7. Ketuk **Keluar** di pojok kanan atas untuk mengakhiri sesi dan kembali ke halaman beranda.
+7. Ketuk **Keluar** di pojok kanan atas untuk langsung mengakhiri sesi dan kembali ke halaman beranda, tanpa dialog konfirmasi.
 
 **Bila gagal**
 - Jika angka bernilai 0 atau daftar kosong, berarti belum ada data pembayaran bulan ini. Catat pembayaran lewat menu Pembayaran.
@@ -339,7 +341,26 @@ Menu **Keluhan** ("Monitoring & Tindak Lanjut Keluhan") menampilkan keluhan peng
 
 ---
 
-### 4.6 Akun Saya (profil)
+### 4.6 Pengumuman
+
+![Pengumuman Pengelola](gambar/pengelola-pengumuman.png)
+
+Menu **Pengumuman** dipakai untuk mengirim informasi ke seluruh penghuni. Penghuni menerimanya di menu **Info** (lihat 4.10).
+
+**Mengirim pengumuman**
+1. Ketuk tab **Pengumuman**.
+2. Isi **Judul**, misalnya "Air mati sementara".
+3. Pilih **Kategori**: **Info**, **Penting**, atau **Rutin**.
+4. Isi **Isi pengumuman**.
+5. Ketuk **Kirim Pengumuman**.
+6. Periksa pengumuman yang terkirim di **Riwayat Pengumuman** (judul, kategori, isi, dan tanggal).
+
+**Bila gagal**
+- Bila ada kolom yang kosong, peringatan muncul di bawah kolom tersebut. Lengkapi lalu kirim lagi.
+
+---
+
+### 4.7 Akun Saya (profil)
 
 ![Akun Saya](gambar/pengelola-akun.png)
 
@@ -372,7 +393,7 @@ Halaman **Akun Saya** menampilkan nama, peran, email, nomor HP, dan metode masuk
 
 **Keluar**
 1. Geser ke bagian bawah halaman Akun.
-2. Ketuk **Keluar** (tombol merah).
+2. Ketuk **Keluar** (tombol merah). Sesi langsung berakhir tanpa dialog konfirmasi.
 
 **Bila gagal**
 - "Password saat ini salah.": periksa kembali password lama.
@@ -380,6 +401,208 @@ Halaman **Akun Saya** menampilkan nama, peran, email, nomor HP, dan metode masuk
 - Jika tautan konfirmasi email tidak datang, tunggu beberapa menit dan periksa folder spam. Jika muncul "Terlalu banyak permintaan email", tunggu lalu coba lagi.
 - Jika kode OTP tidak datang, tunggu hitung mundur selesai lalu kirim ulang.
     
+---
+
+## Panduan Penghuni
+
+Setelah masuk, Penghuni melihat **empat menu** di bagian bawah layar: **Beranda**, **Lapor**, **Info**, dan **Keluar**. Nomor merah pada gambar di bagian ini sama dengan nomor langkah.
+
+### 4.8 Beranda Penghuni
+
+![Beranda Penghuni](gambar/penghuni-beranda.png)
+
+**Tujuan:** layar utama penghuni — melihat lama menghuni, status pembayaran bulan ini, dan jalan pintas ke semua fitur penghuni.
+
+**Prasyarat:** masuk sebagai Penghuni dengan akun yang sudah dihubungkan pengelola dan berstatus aktif.
+
+**Langkah**
+1. Masuk dengan akun penghuni. Beranda tampil dengan sapaan "Halo" dan nama Anda.
+2. Baca kartu biru di bagian atas: **Lama menghuni** (jumlah hari) dan nomor kamar, tanggal masuk, serta status **Pembayaran** bulan berjalan (contoh: "Belum bayar" atau "Lunas").
+3. Ketuk **Gabung Grup WhatsApp Koordinasi** (tombol hijau). WhatsApp terbuka untuk bergabung ke grup koordinasi kos.
+4. Ketuk **Laporkan Masalah / Keluhan Kos** (tombol oranye) untuk membuat keluhan baru (lihat 4.13).
+5. Gunakan empat jalan pintas: **Izin Malam** (4.9), **Pengumuman** (4.10), **Aturan** (4.11), dan **Bukti Bayar** (4.12).
+6. Geser layar ke bawah untuk melihat **Keluhan Saya** dan **Riwayat Tagihan** (daftar tagihan per bulan beserta statusnya, misalnya "Lunas").
+7. Pindah antarlayar lewat bilah bawah: **Beranda**, **Lapor**, **Info**, dan **Keluar**. Ketuk **Keluar** untuk langsung mengakhiri sesi, tanpa dialog konfirmasi.
+8. Ketuk ikon profil di pojok kanan atas untuk membuka **Akun Saya** (4.14).
+
+![Beranda Penghuni setelah digeser](gambar/penghuni-beranda-gulir.png)
+
+**Bila gagal**
+- Bila yang tampil adalah layar Akun Saya dan bukan Beranda, akun Anda belum dihubungkan pengelola (lihat Troubleshooting).
+
+---
+
+### 4.9 Izin Pulang Malam
+
+![Izin Pulang Malam](gambar/penghuni-izin-malam.png)
+
+**Tujuan:** memberi tahu pengelola bahwa Anda akan pulang setelah gerbang dikunci (pukul 22.00), agar pengelola tidak menunggu.
+
+**Prasyarat:** masuk sebagai Penghuni.
+
+**Langkah**
+1. Di Beranda, ketuk **Izin Malam**. Jendela **Izin Pulang Malam** terbuka.
+2. Isi **Perkiraan jam tiba** (contoh: 23:00).
+3. Pilih **Alasan** dari daftar pilihan (contoh: "Kuliah / tugas kelompok").
+4. Isi **Catatan** bila perlu — kolom ini opsional (contoh: pulang dijemput teman).
+5. Ketuk **Kirim Izin**.
+6. Pesan **Izin terkirim ke pengelola ✓** muncul sebentar di bagian bawah layar, lalu Anda kembali ke Beranda.
+
+Untuk membatalkan sebelum mengirim, ketuk tombol **X** di kanan atas jendela.
+
+![Izin terkirim](gambar/penghuni-izin-terkirim.png)
+
+**Bila gagal**
+- Bila ada kolom yang kosong, peringatan muncul di bawah kolom tersebut. Lengkapi lalu kirim lagi.
+- Periksa koneksi internet lalu kirim ulang. Aturan kos mewajibkan konfirmasi ke pengelola untuk pulang malam (lihat 4.11).
+
+---
+
+### 4.10 Info: Pengumuman & Notifikasi
+
+![Info — Pengumuman](gambar/penghuni-info-pengumuman.png)
+
+**Tujuan:** membaca pengumuman dan pengingat dari pengelola kos.
+
+**Prasyarat:** masuk sebagai Penghuni.
+
+**Langkah**
+1. Ketuk tab **Info** di bilah bawah, atau ketuk **Pengumuman** di Beranda. Layar **Info** ("Pengumuman dan pengingat dari pengelola kos") tampil.
+2. Ketuk tab **Pengumuman** atau **Notifikasi** di bagian atas.
+3. Di tab **Pengumuman**, baca kartu pengumuman: judul, lencana kategori (contoh: **Penting**), isi, dan tanggal. Di tab **Notifikasi**, baca pengingat dari pengelola; bila belum ada, tampil tulisan "Belum ada notifikasi".
+4. Ketuk **Beranda** di bilah bawah untuk kembali.
+
+![Info — Notifikasi](gambar/penghuni-info-notifikasi.png)
+
+**Bila gagal**
+- "Belum ada notifikasi" bukan kesalahan: pengelola belum mengirim pengingat.
+- Bila daftar tidak muncul, periksa koneksi internet lalu buka kembali tab **Info**.
+
+---
+
+### 4.11 Aturan & Kontak Darurat
+
+![Aturan & Kontak Darurat](gambar/penghuni-aturan.png)
+
+**Tujuan:** membaca aturan kos dan menghubungi pengelola.
+
+**Prasyarat:** masuk sebagai Penghuni.
+
+**Langkah**
+1. Di Beranda, ketuk **Aturan**. Jendela **Aturan & Kontak Darurat** terbuka.
+2. Baca daftar aturan. Pada contoh: gerbang dikunci pukul 22.00, pulang malam wajib konfirmasi ke pengelola, kerusakan fasilitas dilaporkan lewat aplikasi atau WhatsApp, dan jaga kebersihan serta ketenangan bersama.
+3. Di bagian bawah terdapat nama pengelola kos. Ketuk tombol hijau **Hubungi**. WhatsApp terbuka untuk menghubungi pengelola.
+4. Ketuk tombol **X** untuk menutup jendela.
+
+**Bila gagal**
+- Bila WhatsApp tidak terbuka saat **Hubungi** diketuk, pastikan aplikasi WhatsApp terpasang di HP (belum teruji).
+
+---
+
+### 4.12 Unggah Bukti Bayar
+
+![Unggah Bukti Bayar](gambar/penghuni-bukti-bayar.png)
+
+**Tujuan:** mengirim bukti transfer pembayaran sewa.
+
+**Prasyarat:** masuk sebagai Penghuni dan sudah memiliki foto bukti transfer di HP.
+
+**Langkah**
+1. Di Beranda, ketuk **Bukti Bayar**. Jendela **Unggah Bukti Bayar** terbuka.
+2. Pilih **Periode** pembayaran dari daftar (contoh: November 2026).
+3. Isi **Nominal (Rp)** dengan angka saja, tanpa titik atau koma (contoh: 1200000).
+4. Ketuk kotak **Ketuk untuk pilih foto**, lalu pilih foto bukti transfer dari galeri.
+5. Ketuk **Kirim Bukti**.
+
+Untuk membatalkan sebelum mengirim, ketuk tombol **X** di kanan atas jendela.
+
+**Catatan:** pada versi ini bukti yang terkirim belum terlihat oleh pengelola di aplikasi. Pembayaran dianggap tercatat setelah pengelola mencatatnya sendiri di menu Pembayaran (lihat 4.3).
+
+**Bila gagal**
+- Bila ada kolom yang kosong, peringatan muncul di bawah kolom tersebut. Pastikan periode, nominal, dan foto sudah terisi, lalu kirim lagi.
+- Periksa bahwa koneksi internet aktif.
+
+---
+
+### 4.13 Lapor Keluhan
+
+![Keluhan Baru](gambar/penghuni-lapor-kosong.png)
+
+**Tujuan:** melaporkan kerusakan atau masalah di kos kepada pengelola.
+
+**Prasyarat:** masuk sebagai Penghuni.
+
+**Langkah**
+1. Ketuk tab **Lapor** di bilah bawah, atau ketuk **Laporkan Masalah / Keluhan Kos** di Beranda. Layar **Keluhan Baru** terbuka.
+2. Pilih kategori: **Wi-Fi**, **Fasilitas**, **Air**, atau **Listrik**. Kategori terpilih berwarna biru.
+3. Isi **Ceritakan masalahnya** dengan penjelasan singkat (contoh: air di kamar mandi mati sejak pagi).
+4. Ketuk kotak **Ketuk untuk memilih foto** untuk melampirkan **Foto bukti**. Format JPG/PNG, maksimal 5 MB. Foto yang terpilih ditandai centang dan nama berkasnya.
+5. Ketuk **Kirim Laporan**.
+6. Keluhan yang terkirim muncul di bagian **Keluhan Saya** pada Beranda, berstatus **Masuk**, lengkap dengan tanggal dilaporkan dan bilah tahapan. Ketuk tombol panah kembali untuk keluar dari layar ini.
+
+![Keluhan Baru terisi](gambar/penghuni-lapor-terisi.png)
+
+**Bila gagal**
+- Bila ada kolom yang kosong, peringatan muncul di bawah kolom tersebut. Lengkapi lalu kirim lagi.
+- Bila foto tidak bisa dipilih, pastikan formatnya JPG/PNG dan ukurannya tidak melebihi 5 MB (belum teruji).
+
+---
+
+### 4.14 Akun Saya (Penghuni)
+
+![Akun Saya Penghuni](gambar/penghuni-akun.png)
+
+Halaman **Akun Saya** menampilkan nama, peran, email, nomor HP, dan metode masuk akun. Penghuni juga dapat menghubungkan akun Google dari sini. Layar ini menjadi layar awal bagi akun yang belum dihubungkan pengelola. Tampilannya sama dengan Akun Saya milik Pengelola (4.7).
+
+**Mengenal layar**
+1. Ketuk ikon profil di pojok kanan atas Beranda. Layar **Akun Saya** terbuka.
+2. Baca kartu di atas: nama, **Peran**, **Email**, **Nomor HP**, dan **Metode masuk** (contoh: Nomor HP). Email kosong bila akun masuk dengan nomor HP.
+3. Ketuk **Ubah Password** untuk membuka formulirnya.
+4. Ketuk **Ubah Email** untuk membuka formulirnya.
+5. Ketuk **Ubah Nomor HP** untuk membuka formulirnya.
+6. Ketuk **Hubungkan akun Google** dan pilih akun Google. Google ditambahkan sebagai cara masuk ke akun yang sama, tidak membuat akun baru.
+7. Ketuk **Keluar** (tombol merah) untuk langsung mengakhiri sesi, tanpa dialog konfirmasi.
+8. Ketuk panah kembali di pojok kiri atas untuk kembali ke Beranda.
+
+**Ubah Password**
+
+![Ubah Password](gambar/penghuni-ubah-password.png)
+
+1. Ketuk **Ubah Password** sampai formulirnya terbuka.
+2. Isi **Password saat ini**.
+3. Isi **Password baru** (minimal 8 karakter, kombinasi huruf dan angka).
+4. Isi **Ulangi password baru**.
+5. Ketuk **Simpan password**.
+6. Bila lupa password atau belum punya password, ketuk **Lupa password / belum punya password? Verifikasi dengan kode**.
+
+**Ubah Email**
+
+![Ubah Email](gambar/penghuni-ubah-email.png)
+
+1. Ketuk **Ubah Email**. Email saat ini ditampilkan ("belum ada" bila kosong).
+2. Isi **Email baru**.
+3. Isi **Password saat ini (verifikasi identitas)**.
+4. Ketuk **Kirim tautan konfirmasi**.
+5. Buka email baru (cek juga folder spam), lalu klik tautan konfirmasi. Email baru berlaku setelah tautan diklik.
+
+**Ubah Nomor HP**
+
+![Ubah Nomor HP](gambar/penghuni-ubah-nomor-hp.png)
+
+1. Ketuk **Ubah Nomor HP**. Nomor saat ini ditampilkan dengan sebagian digit tersamar.
+2. Isi **Nomor HP baru** (diawali +62).
+3. Isi **Password saat ini (verifikasi identitas)**.
+4. Ketuk **Kirim kode OTP**. Kode dikirim lewat SMS ke nomor baru.
+5. Masukkan kode, lalu ketuk **Verifikasi nomor**.
+
+**Bila gagal**
+- Bila ada kolom yang kosong, peringatan muncul di bawah kolom tersebut.
+- "Password saat ini salah.": periksa kembali password lama.
+- "Password minimal 8 karakter" atau "Password terlalu lemah": gunakan kombinasi huruf dan angka yang lebih panjang.
+- Bila tautan konfirmasi email tidak datang, tunggu beberapa menit dan periksa folder spam. Bila muncul "Terlalu banyak permintaan email", tunggu lalu coba lagi.
+- Bila kode OTP tidak datang, tunggu hitung mundur selesai lalu kirim ulang.
+- Bila **Hubungkan akun Google** gagal, periksa koneksi internet lalu coba lagi.
+     
  
 ## 5. Troubleshooting
 
