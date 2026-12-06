@@ -154,7 +154,6 @@ Layar **Masuk** menyediakan dua tab: **Email** (tampil lebih dulu) dan **Nomor H
 
 - **Pengelola** diarahkan ke dasbor.
 - **Penghuni** diarahkan ke beranda penghuni.
-- **Penghuni baru** yang belum dihubungkan oleh Pengelola hanya dapat membuka halaman Akun sampai Pengelola menghubungkannya.
 
 **5. Jika masuk gagal**
 
@@ -172,13 +171,12 @@ Layar **Masuk** menyediakan dua tab: **Email** (tampil lebih dulu) dan **Nomor H
 
 > **Catatan:** Aplikasi sengaja tidak membedakan email salah, password salah, dan akun belum terdaftar. Ketiganya menampilkan pesan yang sama supaya orang lain tidak dapat menebak akun yang terdaftar. Demikian pula, jika nomor HP belum terdaftar, layar OTP tetap tampil tetapi SMS tidak akan dikirim. Hubungi pengelola untuk mendaftarkan nomor tersebut.
 
-**6. Lupa password atau belum punya akun**
+**6. Lupa password**
 
 - **Lupa password:** di tab **Email**, ketuk **Lupa password?**, isi email akun, ketuk **Kirim tautan reset**, lalu buka tautan yang dikirim untuk membuat password baru.
 
   <img src="screenshot/06-lupa-password.png" alt="Lupa password" width="260">
 <!-- PERIKSA: layar login pada foto 6 Des tidak lagi menampilkan tautan "Daftar dengan email"; footer-nya "Akun penghuni dibuat oleh Pengelola kos. Belum punya akun? Hubungi Pengelola." Bila pendaftaran mandiri memang sudah dihapus, perbarui baris di bawah, bagian "Cara Mendaftar" Penghuni di atas, dua baris Troubleshooting terkait pendaftaran, dan Changelog. -->
-- **Belum punya akun:** ketuk **Belum punya akun? Daftar dengan email** di bagian bawah layar.
 - **Kembali ke awal:** ketuk **← Kembali ke beranda**.
 
 ## 4. Panduan per Fitur
