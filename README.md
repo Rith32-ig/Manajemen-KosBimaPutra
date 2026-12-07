@@ -1,56 +1,50 @@
-# Welcome to your Expo app 👋
+# Proyek Kelompok 4 — Kos Bima Putra
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Repositori bersama proyek **Kos Bima Putra** (Kelompok 4), aplikasi mobile manajemen kos berbasis peran (**Pengelola** dan **Penghuni**) menggunakan Expo (React Native) dan Supabase untuk memantau kondisi kamar, mengelola data penghuni & akun login, mencatat serta merekap pembayaran sewa, menindaklanjuti keluhan, hingga memprakirakan pendapatan bulanan.
 
-## Get started
+## Rilis & Unduh Aplikasi (`v1.0.0`)
 
-1. Install dependencies
+Berkas **APK Android (`v1.0.0`)** dan arsip **Source Code (`.zip`)** tersedia melalui tautan berikut:
 
-   ```bash
-   npm install
-   ```
+| Artefak Rilis | Tautan | Keterangan |
+|---|---|---|
+| **Unduh APK (`v1.0.0`)** | [Google Drive (`KosBimaPutra-v1.0.0.apk`)](https://drive.google.com/drive/folders/1CzizPV2f03EaM3G91la4QNd6b33uaG6C) | Berkas **`.apk`** Android (`version 1.0.0`, dibuild 5 Desember 2026, ukuran `108.9 MB`, Expo SDK 58, diuji pada Realme 9 Pro / Android 13). |
+| **Source Code (`.zip`)** | [Unduh `main.zip`](https://github.com/Rith32-ig/Manajemen-KosBimaPutra/archive/refs/heads/main.zip) | Arsip source code dari branch `main` repositori [Manajemen-KosBimaPutra](https://github.com/Rith32-ig/Manajemen-KosBimaPutra). |
+| **Panduan Instalasi APK** | [User Guide — Cara Instalasi](./docs/USER-GUIDE.md#2-cara-instalasi) | Langkah pemasangan berkas `.apk` pada perangkat Android serta catatan penggunaan awal. |
 
-2. Start the app
+## Dokumentasi & Laporan (Komponen UAS)
 
-   ```bash
-   npx expo start
-   ```
+- [Laporan Fitur AI Prakiraan Pendapatan (Pertemuan 11)](./Laporan-Praktikum-Pertemuan11.md)
+- [Laporan Revisi CRUD Akun Penghuni & Login Google (Pertemuan 10)](./Laporan-Praktikum-Pertemuan10.md)
+- [Laporan Integrasi Database Supabase (Pertemuan 9)](./Laporan-Praktikum-Pertemuan9.md)
+- [Laporan Perbaikan Pasca-UTS](./PerbaikanUTS.md)
+- [User Guide (Panduan Pengguna)](./docs/USER-GUIDE.md) · [Versi DOCX](./docs/USER-GUIDE.docx)
+- [Skrip Video Demo](./docs/SKRIP-VIDEO-DEMO.md)
+- [Folder Screenshot APK (35 tangkapan layar)](./docs/screenshot/)
 
-In the output, you'll find options to open the app in a
+## Menjalankan Proyek
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Kode sumber aplikasi Expo (`src/`, `app.json`, `package.json`) berada langsung di direktori utama repositori ini. Siapkan variabel lingkungan Supabase dari [`.env.example`](./.env.example) (`EXPO_PUBLIC_SUPABASE_URL` dan `EXPO_PUBLIC_SUPABASE_KEY`), lalu jalankan:
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Perintah tambahan untuk pengembangan:
 
-### Other setup steps
+```bash
+npx expo lint        # Pemeriksaan linter
+npx tsc --noEmit     # Pemeriksaan tipe TypeScript
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Tim Pengembang (Kelas B — Kelompok 4)
 
-## Learn more
+Mata Kuliah **Pemrograman Mobile I** · Dosen Pengampu: **Mohamad Firdaus, M.Kom** · Universitas Islam Negeri Siber Syekh Nurjati Cirebon
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+| Nama | NIM |
+|---|---|
+| Farid Ilham Alghifari | `2488010066` |
+| Dawwas Zakka Sutiono | `2488010015` |
+| Hanifah Eka Fauziah | `2488010060` |
+| Muhammad Dhiyaul Haque | `2488010041` |
